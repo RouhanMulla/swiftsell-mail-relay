@@ -1,0 +1,7 @@
+{
+  "name": "swiftsell-mail-relay",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "dependencies": { "imapflow": "^1.0.190", "mailparser": "^3.7.2", "nodemailer": "^6.9.16" }
+}
